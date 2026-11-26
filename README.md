@@ -17,7 +17,7 @@ This repo is my front door: portfolio, side projects, CV, and a bit about me.
 <a href="https://jeremie.roberrini.com/commonplace"><img src="assets/cards/start-commonplace.svg" width="49%" alt="Commonplace: guides, Figma kits, articles and tools"></a>
 </p>
 
-## ✦ Case studies
+## ✦ UX Design case studies
 
 <p>
 <a href="https://jeremie.roberrini.com/projects/gigapay-international-payments"><img src="assets/cards/case-1.svg" width="49%" alt="Gigapay: Expanding to international payments"></a>
@@ -30,10 +30,9 @@ This repo is my front door: portfolio, side projects, CV, and a bit about me.
 <a href="https://jeremie.roberrini.com/projects"><img src="assets/cards/case-all.svg" width="49%" alt="See all case studies"></a>
 </p>
 
-## ✦ Little apps I made
+## ✦ Little apps 
 
-Small, calm, private by default. No ads, no tracking, no accounts unless you want one.
-
+Small, AI-powered personal projects
 <p>
 <a href="https://roberrini.com/okay-weather"><img src="assets/cards/app-okay-weather.svg" width="49%" alt="Okay Weather: honest forecasts and a rain-aware widget"></a>
 <a href="https://roberrini.com/sundial"><img src="assets/cards/app-sundial.svg" width="49%" alt="Sundial: a sun-path clock for your home screen"></a>
