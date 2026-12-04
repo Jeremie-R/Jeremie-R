@@ -231,6 +231,8 @@ SMALL_STUDIES = [
 ]
 
 APPS = [
+    dict(key="rayons", name="Rayons", icon="rayons.png", tint="#E9ECFF", blob="#FFB8D9",
+         line="Mail, calendar and notes around your projects", chips=["Web", "Android"]),
     dict(key="okay-weather", name="Okay Weather", icon="weather.png", tint="#ECE8FF", blob="#D6CCFF",
          line="Honest forecasts and a rain-aware widget", chips=["Web", "Android"]),
     dict(key="sundial", name="Sundial", icon="sundial.png", tint="#E1EAF6", blob=YELLOW,
@@ -243,8 +245,6 @@ APPS = [
          line="A private journal of the people in your life", chips=["Web", "Offline"]),
     dict(key="nts", name="NTS Downloader", icon="nts.png", tint="#F3F8CF", blob=LIME,
          line="Save NTS radio episodes as tagged MP3s", chips=["Web", "Music"]),
-    dict(key="smart-cv", name="Smart CV", icon="smartcv.png", tint="#E7E9FF", blob="#FFC2E0",
-         line="An editable CV that prints clean", chips=["Web", "Tool"]),
 ]
 
 RESOURCES = [

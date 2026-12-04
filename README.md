@@ -34,17 +34,17 @@ This repo is my front door: portfolio, side projects, CV, and a bit about me.
 
 Small, AI-powered personal projects
 <p>
+<a href="https://roberrini.com/rayons"><img src="assets/cards/app-rayons.svg" width="49%" alt="Rayons: mail, calendar and notes around your projects"></a>
 <a href="https://roberrini.com/okay-weather"><img src="assets/cards/app-okay-weather.svg" width="49%" alt="Okay Weather: honest forecasts and a rain-aware widget"></a>
 <a href="https://roberrini.com/sundial"><img src="assets/cards/app-sundial.svg" width="49%" alt="Sundial: a sun-path clock for your home screen"></a>
 <a href="https://roberrini.com/workout-journal"><img src="assets/cards/app-workout-journal.svg" width="49%" alt="Workout Journal: a calm, simple workout log for the gym"></a>
 <a href="https://roberrini.com/grateful"><img src="assets/cards/app-grateful.svg" width="49%" alt="Grateful: a daily gratitude journal"></a>
 <a href="https://roberrini.com/little-stories"><img src="assets/cards/app-little-stories.svg" width="49%" alt="Little Stories: a private journal of the people in your life"></a>
 <a href="https://nts-downloader.lovable.app/"><img src="assets/cards/app-nts.svg" width="49%" alt="NTS Downloader: save NTS radio episodes as tagged MP3s"></a>
-<a href="https://cv-makover.lovable.app/"><img src="assets/cards/app-smart-cv.svg" width="49%" alt="Smart CV: an editable CV that prints clean"></a>
 <a href="https://roberrini.com"><img src="assets/cards/app-hub.svg" width="49%" alt="roberrini.com: all my little apps in one place"></a>
 </p>
 
-<sub>Source code: [Okay Weather](https://github.com/Jeremie-R/OkayWeatherAi) · [Sundial](https://github.com/Jeremie-R/sundial-widget) · [Workout Journal](https://github.com/Jeremie-R/WorkoutJournal) · [Grateful](https://github.com/Jeremie-R/Grateful-Journal) · [Little Stories](https://github.com/Jeremie-R/LittleStories)</sub>
+<sub>Source code: [Rayons](https://github.com/Jeremie-R/rayons) · [Okay Weather](https://github.com/Jeremie-R/OkayWeatherAi) · [Sundial](https://github.com/Jeremie-R/sundial-widget) · [Workout Journal](https://github.com/Jeremie-R/WorkoutJournal) · [Grateful](https://github.com/Jeremie-R/Grateful-Journal) · [Little Stories](https://github.com/Jeremie-R/LittleStories)</sub>
 
 ## ✦ In this repo
 
